@@ -1,1 +1,1 @@
-Welcome to the fmiapp wiki!
+[Development Log](https://github.com/razvancazacu/fmiapp/wiki/Development-Process)
