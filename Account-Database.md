@@ -7,7 +7,7 @@
 >   `create_time` timestamp NULL DEFAULT CURRENT_TIMESTAMP,
 >   PRIMARY KEY (`username`),
 >   UNIQUE KEY `username_UNIQUE` (`username`)) ;
-***
+
 - Realised that portability is an issue so I changed the db from a mysql localhost database to a database hosted on azure mysql server.
 ***
 15.05
