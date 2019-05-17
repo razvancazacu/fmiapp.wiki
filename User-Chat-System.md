@@ -1,3 +1,9 @@
+# 16 May
+Some commands implemented such as: 
+ - /pm and port number to send a private message to an logged user
+
+# 18 May
+
 # User Chat System 
 Chat System can be used with following syntax:
 
